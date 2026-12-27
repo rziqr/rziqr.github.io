@@ -1,6 +1,8 @@
 baseURL: "https://raoziqra.com/"
 locale: "en-us"
-title: "Rao Ziqra"
+homeInfoParams:
+    Title: "Hi, I'm Ziqra"
+    Content: "Welcome to my corner of the internet — my blog and wishlist."
 theme: "PaperMod"
 
 params:
