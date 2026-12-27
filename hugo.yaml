@@ -1,1 +1,23 @@
+baseURL: "https://raoziqra.com/"
+languageCode: "en-us"
+title: "Rao Ziqra"
+theme: "PaperMod"
 
+params:
+  defaultTheme: auto
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  homeInfoParams:
+    Title: "Hi, I'm Ziqra"
+    Content: "Welcome to my corner of the internet — my blog and wishlist."
+
+menu:
+  main:
+    - identifier: posts
+      name: Posts
+      url: /posts/
+      weight: 10
+    - identifier: wishlist
+      name: Wishlist
+      url: /wishlist/
+      weight: 20
