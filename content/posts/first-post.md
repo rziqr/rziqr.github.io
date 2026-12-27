@@ -18,5 +18,5 @@ Guddu bhai made me do it :)
 Ever heard of 'the devil made me do it'?\
 NO correlation with Guddu bhai WHATSOEVER!
 
-That's it for now!\
-*Wa-an laysa lil-insāni illā mā saʿā*
+And that's it for now.\
+*Wa-an laysa lil-insāni illā mā saʿā* 
