@@ -9,7 +9,7 @@ params:
     ShowPostNavLinks: true
     homeInfoParams:
         Title: "Hi, I'm Ziqra"
-        Content: "Here is a little of my world."
+        Content: "Here is a little of my world with blog posts and a wishlist :)"
 
 menu:
     main:
