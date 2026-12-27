@@ -7,7 +7,7 @@ ShowReadingTime: false
 Things I'm currently wishing for:
 
 ## Lens
-- [Lenskart Air POP with BLU Screen lenses - Grey, Large]((https://www.lenskart.com/lenskart-air-la-e17026-c1-eyeglasses.html)) — prev specs broke
+- [Lenskart Air POP with BLU Screen lenses - grey, large](https://www.lenskart.com/lenskart-air-la-e17026-c1-eyeglasses.html) — prev specs broke
 
 ## Steamer
 - [Hamilton Garment Steamer](https://www.amazon.in/gp/product/B0F18VFW6T/ref=ox_sc_act_title_6?smid=A3NHI6I6BLM5FG&th=1) — for abaya 
